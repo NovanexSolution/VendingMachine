@@ -175,8 +175,8 @@ Database credentials are currently set in `MySQL.java`. Before using this beyond
 ## Team
 
 Developed by the Novanex Solution group:
-- Ishara Madhushankha: [your role and modules, e.g. Java app, Arduino integration]
-- [Teammate name]: [role]
+- Ishara Madhushankha: Project Mangement and Core Development: Java app, Arduino integration
+- Minupama Yuhansi: UI Designer & Developer
 
 ## License
 
